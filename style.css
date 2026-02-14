@@ -1,0 +1,238 @@
+:root {
+  --accent: #c75c2a;
+  --text: #222222;
+  --muted: #f7f5f2;
+  --bg: #ffffff;
+  --border: #e8e2dc;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN",
+    "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.8;
+  color: var(--text);
+  background: var(--bg);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+}
+
+.container {
+  width: min(100% - 2rem, 1100px);
+  margin-inline: auto;
+}
+
+.narrow {
+  width: min(100% - 2rem, 800px);
+}
+
+.section {
+  padding: 4.5rem 0;
+}
+
+.section-muted {
+  background: var(--muted);
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.site-header .container {
+  padding: 1rem 0;
+}
+
+.logo-text {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.section-hero {
+  padding: 6rem 0 5rem;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 6vw, 3rem);
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  line-height: 1.35;
+  margin-bottom: 1.25rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  margin-bottom: 0.6rem;
+}
+
+.lead {
+  margin-top: 1.25rem;
+  font-size: 1.05rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1.6rem;
+  padding: 0.85rem 1.3rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* CTAボタンを最優先で目立たせる */
+.btn-cta {
+  background: var(--accent);
+  color: #ffffff;
+  border: 2px solid var(--accent);
+}
+
+.btn-large {
+  width: 100%;
+  max-width: 420px;
+}
+
+.list {
+  list-style: disc;
+  padding-left: 1.4rem;
+}
+
+.list li + li {
+  margin-top: 0.8rem;
+}
+
+.split {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.split-media img {
+  border-radius: 0.75rem;
+}
+
+.split-content p + p {
+  margin-top: 0.9rem;
+}
+
+.card-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+}
+
+.step-grid {
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+}
+
+.step {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  background: #ffffff;
+}
+
+.faq-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.2rem;
+  background: #ffffff;
+}
+
+.faq-item p {
+  margin-top: 0.4rem;
+}
+
+.section-cta {
+  text-align: center;
+  background: #ffffff;
+  border-top: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+}
+
+.site-footer .container {
+  padding: 1.4rem 0;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* Breakpoint: 768px only */
+@media (min-width: 768px) {
+  .section {
+    padding: 5.5rem 0;
+  }
+
+  .split {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .step-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
